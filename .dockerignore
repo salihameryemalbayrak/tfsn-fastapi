@@ -1,0 +1,31 @@
+# Python cache ve bytecode dosyaları
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Sanal ortam
+venv/
+.env/
+
+# IDE / OS dosyaları
+.vscode/
+.idea/
+.DS_Store
+
+# Git ve dokümantasyon
+.git/
+.gitignore
+README.md
+
+# Büyük model veya veri dosyaları (yerel çalıştırma için gerekebilir)
+*.h5
+*.keras
+*.pt
+*.pth
+
+# Geçici dosyalar
+*.log
+*.tmp
+*.bak

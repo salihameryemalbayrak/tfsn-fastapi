@@ -1,0 +1,15 @@
+version: "3.9"
+
+services:
+  fastapi-app:
+    container_name: tfsn-fastapi-app
+    build: .
+    ports:
+      - "7001:7001"
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONPATH=/app/src
+    # Geliştirme sırasında kod/modeli canlı görmek istersen:
+    volumes:
+      - ./src:/app/src:ro
+      - ./model:/app/model:ro

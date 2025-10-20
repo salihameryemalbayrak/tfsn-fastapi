@@ -1,0 +1,69 @@
+# -------------------------------
+# Python & FastAPI Projesi .gitignore
+# -------------------------------
+
+# Sanal ortam klasörü
+venv/
+.env/
+*.env
+
+# Python cache dosyaları
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE / editör ayarları
+.vscode/
+.idea/
+*.swp
+
+# Model ağırlıkları (büyük dosyalar)
+*.h5
+*.hdf5
+*.ckpt
+*.keras
+*.pth
+*.pt
+*.tflite
+model/*.h5
+model/*.keras
+model/*.pth
+model/*.pt
+model/*.tflite
+
+# Derleme & geçici dosyalar
+*.log
+*.out
+*.bak
+*.tmp
+*.csv
+
+# PyInstaller dosyaları
+build/
+dist/
+*.spec
+
+# Docker geçici klasörleri
+*.pid
+*.sock
+*.tar
+docker-compose.override.yml
+**/__pycache__/
+
+# Jupyter / Colab
+.ipynb_checkpoints/
+*.ipynb
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
+
+# FastAPI / Uvicorn cache
+*.db
+*.sqlite
+*.sqlite3
+
+# Test ve sonuç klasörleri
+test_results/
+reports/
+logs/
